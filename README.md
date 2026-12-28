@@ -1,6 +1,6 @@
 # Hi, I'm Aaron 👋
 
-I study Statistics and Philosophy at Duke, with a certificate in Innovation & Entrepreneurship. I build models that help teams make better decisions, working where sports analytics meets sports science. In my free time I love practicing piano, reading Russian literature, rock climbing, trivia nights and hiking!
+I study Statistics and Philosophy at Duke, with a certificate in Innovation & Entrepreneurship. I build models that help teams make better decisions, working where sports analytics meets sports science.
 
 ## Projects
 - **[When Is a Coach's Challenge Worth It?](https://github.com/ASiminou/cbb-coach-challenge-model)**: A win probability model built on 1M+ men's college basketball possessions, turned into an R Shiny app that tells coaches when an out-of-bounds call is worth challenging.
@@ -17,7 +17,7 @@ I study Statistics and Philosophy at Duke, with a certificate in Innovation & En
 R (tidyverse, ggplot2, Shiny, Quarto) · Python · SQL · Catapult · Vald · Trackman · Second Spectrum
 
 ## Outside of data
-I founded Plato and Play-Doh, Duke's largest student philosophy club. I also play piano (currently Chopin's Nocturnes), read Russian literature, rock climb, hike and go to trivia nights.
+I founded Plato and Play-Doh, Duke's largest student philosophy club. I also play piano (currently Chopin's Ballades), read Russian literature (currently rereading Anna Karenina), rock climb, hike and go to trivia nights.
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/aaron-siminou) · Aaron.Siminou@Duke.edu
